@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1672-richest-customer-wealth](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1800-maximum-ascending-subarray-sum](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2256-minimum-average-difference](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
@@ -85,6 +86,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0974-subarray-sums-divisible-by-k](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [2256-minimum-average-difference](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
 ## Math
