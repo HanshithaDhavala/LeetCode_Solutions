@@ -1,16 +1,14 @@
+from collections import deque
 class Solution:
     def timeRequiredToBuy(self, tickets: list[int], k: int) -> int:
-        total = 0
-        target = tickets[k]
-        for i in range(len(tickets)):
-            if i <= k:
-                if tickets[i] < target:
-                    total = total + tickets[i]
-                else:
-                    total = total + target
-            else:
-                if tickets[i] < target - 1:
-                    total = total + tickets[i]
-                else:
-                    total = total + (target - 1)
-        return total
+        q = deque(range(len(tickets)))
+        time = 0
+        while q:
+            i = q.popleft()
+            tickets[i] -= 1
+            time += 1
+            if i == k and tickets[i] == 0:
+                return time
+            if tickets[i] > 0:
+                q.append(i)
+        return time
