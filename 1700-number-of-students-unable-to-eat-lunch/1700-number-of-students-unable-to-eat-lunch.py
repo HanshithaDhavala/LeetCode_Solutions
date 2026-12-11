@@ -13,4 +13,4 @@ class Solution:
                 s1.append(front)
                 attempts += 1
 
-        return len(s2)
+        return len(s1)
