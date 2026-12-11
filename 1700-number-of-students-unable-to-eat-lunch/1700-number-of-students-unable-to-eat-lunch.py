@@ -1,16 +1,16 @@
+from collections import deque
 class Solution:
     def countStudents(self, students: list[int], sandwiches: list[int]) -> int:
-        s1 = students
-        s2 = sandwiches
-        attempts = 0
-        while len(s1) > 0 and attempts < len(s1):
-            if s1[0] == s2[0]:
-                s1.pop(0)
-                s2.pop(0)
-                attempts = 0
+        q = deque(students)
+        i = 0
+        failattempts = 0
+        while q and failattempts<len(q):
+            if q[0] == sandwiches[i]:
+                q.popleft()
+                i += 1
+                failattempts = 0
             else:
-                front = s1.pop(0)
-                s1.append(front)
-                attempts += 1
-
-        return len(s1)
+                students = q.popleft()
+                q.append(students)
+                failattempts += 1
+        return len(q)
