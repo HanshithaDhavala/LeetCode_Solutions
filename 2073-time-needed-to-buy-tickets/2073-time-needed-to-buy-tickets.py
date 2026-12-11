@@ -1,7 +1,7 @@
 from collections import deque
 class Solution:
     def timeRequiredToBuy(self, tickets: list[int], k: int) -> int:
-        q = deque(range(len(tickets)))
+        q = deque(range(len(tickets))) # it stores the indeices of the queue
         time = 0
         while q:
             i = q.popleft()
