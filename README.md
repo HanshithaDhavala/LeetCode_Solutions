@@ -392,5 +392,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0707-design-linked-list](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0707-design-linked-list/) | Medium |
 <!---LeetCode Topics End-->
