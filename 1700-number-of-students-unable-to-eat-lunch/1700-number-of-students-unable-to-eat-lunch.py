@@ -14,3 +14,4 @@ class Solution:
                 q.append(students)
                 failattempts += 1
         return len(q)
+        
