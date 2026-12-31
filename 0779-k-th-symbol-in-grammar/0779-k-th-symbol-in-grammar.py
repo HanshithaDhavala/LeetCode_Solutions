@@ -6,3 +6,5 @@ class Solution:
         if k <= mid:
             return self.kthGrammar(n - 1, k)
         return 1 - self.kthGrammar(n - 1, k - mid)
+
+        
