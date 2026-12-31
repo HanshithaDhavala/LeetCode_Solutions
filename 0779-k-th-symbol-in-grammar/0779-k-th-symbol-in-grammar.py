@@ -1,10 +1,8 @@
 class Solution:
     def kthGrammar(self, n: int, k: int) -> int:
-        def extra(idx : int) -> int:
-            if idx == 0:
-                return 0
-            base = extra(idx // 2)
-            return base if idx % 2 == 0 else 1 - base
-
-        return extra(k-1)
-        
+        if n == 1:
+            return 0
+        mid = 2 ** (n - 2)
+        if k <= mid:
+            return self.kthGrammar(n - 1, k)
+        return 1 - self.kthGrammar(n - 1, k - mid)
