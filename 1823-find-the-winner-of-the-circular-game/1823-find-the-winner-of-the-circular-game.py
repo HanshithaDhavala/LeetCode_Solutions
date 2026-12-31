@@ -1,8 +1,10 @@
+from collections import deque
+
 class Solution:
     def findTheWinner(self, n: int, k: int) -> int:
-        winner = 0
-
-        for i in range(2, n + 1):
-            winner = (winner + k) % i
-
-        return winner + 1
+        q = deque(range(1, n + 1))
+        while len(q) > 1:
+            for _ in range(k - 1):
+                q.append(q.popleft())
+            q.popleft()
+        return q[0]
