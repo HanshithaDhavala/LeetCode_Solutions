@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1672-richest-customer-wealth](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [1800-maximum-ascending-subarray-sum](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -107,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1137-n-th-tribonacci-number](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3870-count-commas-in-range](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3870-count-commas-in-range/) | Easy |
@@ -273,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0050-powx-n](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0050-powx-n/) | Medium |
 | [0206-reverse-linked-list](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -312,6 +315,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0682-baseball-game](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -404,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0232-implement-queue-using-stacks](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0933-number-of-recent-calls](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/HanshithaDhavala/LeetCode_Solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
